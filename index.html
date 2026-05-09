@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kairo Money - Simple Budget Tracker</title>
+  <meta name="description" content="Kairo Money is a simple iPhone budget tracker for monthly category budgets and daily spend logging.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" aria-label="Primary navigation">
+    <a class="brand" href="index.html">Kairo Money</a>
+    <nav class="nav-links" aria-label="Site links">
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-scene" aria-hidden="true">
+        <div class="budget-panel panel-one">
+          <span>Groceries</span>
+          <strong>$420 / $600</strong>
+          <i style="--w: 70%"></i>
+        </div>
+        <div class="budget-panel panel-two over">
+          <span>Dining</span>
+          <strong>$245 / $200</strong>
+          <i style="--w: 100%"></i>
+        </div>
+        <div class="phone-frame">
+          <div class="phone-top"></div>
+          <div class="phone-screen">
+            <p class="phone-kicker">May 2026</p>
+            <h2>$1,284</h2>
+            <p class="phone-sub">spent of $3,200</p>
+            <div class="phone-row">
+              <span>Rent / Mortgage</span>
+              <small>$1,450 / $1,450</small>
+              <i style="--w: 100%"></i>
+            </div>
+            <div class="phone-row">
+              <span>Car Payment</span>
+              <small>$390 / $390</small>
+              <i style="--w: 100%"></i>
+            </div>
+            <div class="phone-row good">
+              <span>Groceries</span>
+              <small>$420 / $600</small>
+              <i style="--w: 70%"></i>
+            </div>
+            <div class="phone-row warn">
+              <span>Subscriptions</span>
+              <small>$82 / $95</small>
+              <i style="--w: 86%"></i>
+            </div>
+            <div class="phone-actions">
+              <b>Assign unassigned</b>
+              <b>Add category</b>
+            </div>
+          </div>
+        </div>
+        <div class="budget-panel panel-three good">
+          <span>Monthly history</span>
+          <strong>Under by $316</strong>
+          <i style="--w: 84%"></i>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">No bank linking. No spreadsheets.</p>
+        <h1 id="hero-title">Kairo Money</h1>
+        <p class="hero-lede">A simple budget tracker for people who want one monthly graph, quick daily journal entries, and a clear over-or-under answer.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#pricing">Start with 30 days free</a>
+          <a class="secondary-action" href="privacy.html">Read privacy policy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="section-heading">
+        <p class="eyebrow">The whole loop</p>
+        <h2 id="how-title">Set budgets. Log spends. Watch the month fill up.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-number">01</span>
+          <h3>Monthly category budgets</h3>
+          <p>Start with rent, car payment, groceries, subscriptions, education, and the usual monthly categories. Add custom categories when life does not fit the default list.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">02</span>
+          <h3>Daily spend journal</h3>
+          <p>Pick a category, enter the amount, and add an optional note. The home graph updates immediately.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-number">03</span>
+          <h3>Over or under by month</h3>
+          <p>Insights show previous months against the planned budget, so the answer is obvious: under budget or over budget.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section" aria-labelledby="privacy-title">
+      <div>
+        <p class="eyebrow">Built for manual tracking</p>
+        <h2 id="privacy-title">Your budget stays simple and local.</h2>
+      </div>
+      <div class="plain-copy">
+        <p>Kairo Money does not ask for bank credentials, does not link financial institutions, and does not require transaction imports. You write down what you spend, category by category.</p>
+        <p>Account and subscription handling use Apple Sign In and RevenueCat. Budget data is stored on your device.</p>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing" aria-labelledby="pricing-title">
+      <div class="pricing-card">
+        <p class="eyebrow">Pricing</p>
+        <h2 id="pricing-title">30 days free, then $4.99/month.</h2>
+        <p>Use the full tracker first. Cancel anytime from your Apple ID subscriptions.</p>
+        <a class="primary-action" href="terms.html">View terms</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Kairo Money</p>
+    <div>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="mailto:TODO_SUPPORT_EMAIL@example.com">Support</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
