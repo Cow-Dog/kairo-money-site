@@ -2,6 +2,8 @@
 
 Static marketing, privacy, and terms site for Kairo Money.
 
+Live site: https://cow-dog.github.io/kairo-money-site/
+
 ## Local preview
 
 Open `index.html` directly in a browser, or publish the contents of this folder with GitHub Pages.
